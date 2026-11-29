@@ -1,10 +1,10 @@
 default: build
 
 build:
-    go build -v -o build/app
+    go build -v -o ./build/aoc ./cmd/aoc
 
 run: build
-    ./build/app
+    ./build/aoc
 
 test:
     go test -v ./...
