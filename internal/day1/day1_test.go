@@ -1,15 +1,13 @@
 package day1
 
 import (
-	"os"
 	"testing"
+
+	"github.com/yatoenough/aoc2026/internal/utils"
 )
 
 func TestPart1(t *testing.T) {
-	f, err := os.Open("test.txt")
-	if err != nil {
-		panic(err)
-	}
+	f := utils.GetInputFile("test.txt")
 	defer f.Close()
 
 	got := Day1(f, true) // most common
@@ -20,10 +18,7 @@ func TestPart1(t *testing.T) {
 }
 
 func TestPart2(t *testing.T) {
-	f, err := os.Open("test.txt")
-	if err != nil {
-		panic(err)
-	}
+	f := utils.GetInputFile("test.txt")
 	defer f.Close()
 
 	got := Day1(f, false) // least common
